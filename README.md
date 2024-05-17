@@ -4,6 +4,8 @@
 
 ![p](https://github.com/bell-kevin/cs3230summer2024davidHortonHomework2/blob/main/Screenshot%20from%202024-05-15%2001-07-47.png)
 
+![p](https://github.com/bell-kevin/cs3230summer2024davidHortonHomework2/blob/main/Screenshot%20from%202024-05-16%2019-35-37.png)
+
 CS 3230 Assignment #2
 
 Goal: make your chatbot smarter
